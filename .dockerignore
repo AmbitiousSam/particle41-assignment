@@ -1,0 +1,7 @@
+.git
+.github
+.claude
+terraform
+*.md
+.gitignore
+.dockerignore
